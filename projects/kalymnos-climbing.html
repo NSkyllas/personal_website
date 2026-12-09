@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalymnos Climbing GIS Inventory | Nomikos Skyllas</title>
+  <meta name="description" content="An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kalymnos Climbing GIS Inventory | Nomikos Skyllas">
+  <meta property="og:description" content="An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-row">
+      <a class="wordmark" href="../index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap " id="main">
+
+    <div class="case-header">
+      <h1>Kalymnos Climbing GIS Inventory</h1>
+      <p class="lede">An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
+      <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
+    </div>
+      <figure>
+        <img src="../assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+        <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic. <a href="../assets/images/kalymnos-inventory.webp">Open full-size figure</a>.</figcaption>
+      </figure>
+    <div class="prose case-content">
+
+<section><h2>Context</h2><p>An access inventory needs to answer several distinct questions. Where is the climbing area? How is it approached? Which mapped parcels do those features intersect? The evidence can differ for each answer, so each feature needs its own record.</p></section>
+<section><h2>From source to inventory</h2><p>The workflow ranks sources and records the origin and review status of each geometry. When sources disagree, the review record can explain why a location was retained or revised. Climbing areas, approach paths and parking are maintained as distinct layers.</p><p>Terrain can suggest places to investigate. Those inferred, unconfirmed candidates belong in a separate layer and require corroborating evidence before they can enter the verified inventory.</p></section>
+<section><h2>What the inventory supports</h2><p>Intersecting mapped features with cadastral parcels identifies where parcel records need review. The intersections are spatial screening evidence. Access rights require a separate check. Together, the mapped layers and their audit trail support documentation, field review and decisions about where to investigate next.</p></section>
+
+    </div>
+    <details class="prose">
+      <summary>Technical details</summary>
+      <p>The processing design separates source records, reviewed geometries, inferred terrain candidates and derived parcel intersections. Retaining source references, review decisions and repeatable overlay steps lets reviewers trace a change back to its evidence and rerun intersections when a feature is updated.</p><p class="meta">GIS · Terrain screening · Vector overlay · Cadastral intersection</p>
+    </details>
+    <ul class="links"><li><a href="../projects.html">← All projects</a></li></ul>
+  </main>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+</body>
+</html>

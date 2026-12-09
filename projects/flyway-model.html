@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Migratory Flyway Model | Nomikos Skyllas</title>
+  <meta name="description" content="Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Migratory Flyway Model | Nomikos Skyllas">
+  <meta property="og:description" content="Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-row">
+      <a class="wordmark" href="../index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap " id="main">
+
+    <div class="case-header">
+      <h1>Migratory Flyway Model</h1>
+      <p class="lede">Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
+      <p class="meta">Movement ecology · Least-cost paths · 2025</p>
+    </div>
+      <figure>
+        <img src="../assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55.">
+        <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>. <a href="../assets/images/flyway-fit.webp">Open full-size figure</a>.</figcaption>
+      </figure>
+    <div class="prose case-content">
+
+<section><h2>Why take the longer route?</h2><p>A shorter route can save time, but a detour may offer favourable winds or feeding opportunities. This study tested how those trade-offs explain the paths of Arctic terns travelling across the Atlantic.</p></section>
+<section><h2>Comparing simulations with tracking data</h2><p>The model assigned costs to travel distance, wind support, crosswinds and food availability, then searched for routes with the lowest total cost under different weights. Simulated routes were compared with tracking data from Arctic terns breeding in Svalbard and the Netherlands.</p></section>
+<section><h2>What the comparison showed</h2><p>Wind support mattered most in the closest simulations for Svalbard terns. Shorter distances and greater food availability mattered more for the Dutch population. The Svalbard routes were consistent with minimising effort and the Dutch routes with minimising time.</p><p>The highest error occurred on the Svalbard autumn route via Africa, where the model missed a North Atlantic staging area. Including that area as an intermediate stop improved the fit.</p></section>
+
+    </div>
+    <details class="prose">
+      <summary>Technical details</summary>
+      <p>Least-cost routes were evaluated against median tracked longitudes in 10° latitude bands. Gradient-boosted regression estimated airspeed from wind conditions and location, supporting estimates of flight time and effort. The archived notebooks separate route simulation from path statistics and regression.</p><p class="meta">R · Python · Jupyter · Least-cost path modelling · Gradient boosting</p><ul class="links"><li><a href="https://doi.org/10.1111/geb.70016">Read the study</a></li><li><a href="https://doi.org/10.5281/zenodo.14825746">Study data</a></li><li><a href="https://zenodo.org/records/14825789">Analysis notebooks</a></li></ul>
+    </details>
+    <ul class="links"><li><a href="../projects.html">← All projects</a></li></ul>
+  </main>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+</body>
+</html>
