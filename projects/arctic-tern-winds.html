@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arctic Terns and Atlantic Winds | Nomikos Skyllas</title>
+  <meta name="description" content="Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arctic Terns and Atlantic Winds | Nomikos Skyllas">
+  <meta property="og:description" content="Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-row">
+      <a class="wordmark" href="../index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap " id="main">
+
+    <div class="case-header">
+      <h1>Arctic Terns and Atlantic Winds</h1>
+      <p class="lede">Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.</p>
+      <p class="meta">Movement ecology · ERA5 · CMIP6 · 2023</p>
+    </div>
+    <figure>
+      <img src="../assets/images/arctic-tern-wind.webp" width="1200" height="595" alt="Median drift ratio and standard deviation. Svalbard, 0.51 ± 0.18. Netherlands, 0.00 ± 0.31.">
+      <figcaption>A drift ratio near zero indicates that birds mostly countered crosswinds. Higher positive values indicate more drift with the wind. Points show medians and whiskers show one standard deviation. <a href="https://doi.org/10.1016/j.ecochg.2023.100076">Source study</a>.</figcaption>
+    </figure>
+    <div class="prose case-content">
+      <section>
+        <h2>Do terns follow the wind?</h2>
+        <p>A tailwind can help a tern make progress, while a crosswind can push it sideways. A bird can let the wind carry it off course or adjust its heading to stay on track. The study compared how Arctic terns breeding in Svalbard and the Netherlands handle those choices across the Atlantic.</p>
+      </section>
+      <section>
+        <h2>Matching tracks to wind fields</h2>
+        <p>The study combined geolocator tracks from 61 Svalbard terns and 11 Dutch terns with ERA5 wind estimates. It measured how much of the wind acted along each flight segment and how much acted across it. Comparing winds on actual travel dates with winds on other dates and in other years helped assess how closely migration coincided with favourable conditions.</p>
+      </section>
+      <section>
+        <h2>Two populations, different responses</h2>
+        <p>Svalbard terns typically received about 3 m/s of wind support and often drifted with crosswinds. Dutch terns received little net wind support, experienced more variable conditions, and usually compensated for crosswinds.</p>
+        <p>Five climate models projected changes in wind support that varied by region and route. The authors suggested that Svalbard terns might be able to adjust their routes as winds change. Whether Dutch terns can continue compensating for crosswinds under future conditions remains uncertain.</p>
+      </section>
+    </div>
+    <details class="prose">
+      <summary>Technical details</summary>
+      <p>The study evaluated 29 CMIP6 models against ERA5 and selected five to assess future wind support under SSP5-8.5. The repository contains exploratory tracking and wind-support notebooks, earlier CMIP5 comparisons, and an inventory of the published figures. The final CMIP6 analysis and figure-generation files are still being recovered.</p>
+      <ul class="links">
+        <li><a href="https://doi.org/10.1016/j.ecochg.2023.100076">Read the study</a></li>
+        <li><a href="https://github.com/NSkyllas/arctic-tern-flyways-atlantic-winds">Research repository</a></li>
+      </ul>
+    </details>
+    <p class="prose">The later <a href="flyway-model.html">Migratory Flyway Model</a> study used simulations to test how wind, distance and food availability shape routes.</p>
+    <ul class="links"><li><a href="../projects.html">← All projects</a></li></ul>
+  </main>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+</body>
+</html>
