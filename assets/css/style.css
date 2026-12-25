@@ -49,6 +49,7 @@ section + section, .section-gap { margin-top: 3.8rem; }
 .project-copy h3 a:hover, .project-copy h2 a:hover { color: var(--accent); text-decoration-color: currentColor; }
 figure { margin: 0; }
 .figure-link { display: block; }
+picture { display: block; }
 img { display: block; width: 100%; height: auto; background: var(--surface); }
 .video { max-width: 720px; }
 .video + .video { margin-top: 2.4rem; }
