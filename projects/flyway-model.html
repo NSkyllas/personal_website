@@ -16,7 +16,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3d9f2098">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +31,7 @@
       </nav>
     </div>
   </header>
-  <main class="wrap " id="main">
+  <main class="wrap tufte" id="main">
 
     <div class="case-header">
       <h1>Migratory Flyway Model</h1>
@@ -53,12 +53,12 @@
       </section>
       <section>
         <h2>Comparing simulations with tracking data</h2>
-        <p>The model assigned costs to travel distance, wind support, crosswinds and food availability, then searched for routes with the lowest total cost under different weights. Simulated routes were compared with tracking data from Arctic terns breeding in Svalbard and the Netherlands.</p>
+        <p>The model assigned costs to travel distance, wind support, crosswinds and food availability, then searched for routes with the lowest total cost<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle"><span class="sidenote">Least-cost path modelling: every step across a gridded map has a cost, and the route is the path with the smallest total.</span> under different weights. Simulated routes were compared with tracking data from Arctic terns breeding in Svalbard and the Netherlands.<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle"><span class="sidenote">Routes were compared with the median tracked longitude in each 10° band of latitude.</span></p>
       </section>
       <section>
         <h2>What the comparison showed</h2>
-        <p>Wind support mattered most in the closest simulations for Svalbard terns. Shorter distances and greater food availability mattered more for the Dutch population. The Svalbard routes were consistent with minimising effort and the Dutch routes with minimising time.</p>
-        <p>The highest error occurred on the Svalbard autumn route via Africa, where the model missed a North Atlantic staging area. Including that area as an intermediate stop improved the fit.</p>
+        <p>Wind support mattered most in the closest simulations for Svalbard terns. Shorter distances and greater food availability mattered more for the Dutch population. The Svalbard routes were consistent with minimising effort and the Dutch routes with minimising time.<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle"><span class="sidenote">Gradient-boosted regression estimated airspeed from wind conditions and location, giving the flight time and effort of each route.</span></p>
+        <p>The highest error occurred on the Svalbard autumn route via Africa, where the model missed a North Atlantic staging area.<label for="sn-4" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-4" class="margin-toggle"><span class="sidenote">A staging area is a stopover where birds rest and feed for days or weeks.</span> Including that area as an intermediate stop improved the fit.</p>
       </section>
 
     </div>
