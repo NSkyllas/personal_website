@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barnacle Geese and Arctic Winds | Nomikos Skyllas</title>
+  <meta name="description" content="How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic, from GPS tracks and ERA5 winds.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barnacle Geese and Arctic Winds | Nomikos Skyllas">
+  <meta property="og:description" content="How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic, from GPS tracks and ERA5 winds.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-row">
+      <a class="wordmark" href="../index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap " id="main">
+
+    <div class="case-header">
+      <h1>Barnacle Geese and Arctic Winds</h1>
+      <p class="lede">How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic.</p>
+      <p class="meta">Movement ecology · GPS tracking · ERA5 · In preparation</p>
+    </div>
+    <div class="prose case-content">
+      <section>
+        <h2>Air distance and ground distance</h2>
+        <p>A goose with a tailwind covers more ground than it flies through the air. With a headwind it has to fly further than the ground it gains. The difference between the two distances shows how much the wind helped or cost a bird over a whole migration, including the days it chose to wait.</p>
+      </section>
+      <section>
+        <h2>Matching tracks to wind fields</h2>
+        <p>The study combines GPS tracks of the Greenland, Svalbard and Russian populations with hourly ERA5 winds between 1000 and 900 hPa, from 2019 to 2023. For each flight it compares the distance flown through the air with the distance covered over the ground, and it asks whether birds left on better winds than they could have had on other days.</p>
+      </section>
+      <section>
+        <h2>Three journeys</h2>
+        <p>Each animation follows one tracked goose over the 925 hPa wind, about 750 m up. The line below the map builds up the bird's air distance as it travels: green where it flew with a tailwind, red against a headwind. The band shows the wind while it waited. Captions pause the animation briefly as the story unfolds.</p>
+      </section>
+    </div>
+
+    <figure class="video">
+      <video controls preload="none" playsinline width="720" height="720" poster="../assets/images/geese-svalbard_autumn.webp" aria-describedby="cap-sv">
+        <source src="../assets/video/geese-svalbard_autumn.mp4" type="video/mp4">
+        <a href="../assets/video/geese-svalbard_autumn.mp4">Download the Svalbard autumn animation (MP4, 2.2 MB)</a>
+      </video>
+      <figcaption id="cap-sv"><strong>Svalbard, autumn 2023 · 70 s.</strong> A storm keeps the goose on Bear Island for almost six days. A tailwind then carries it far, before headwinds along Norway and over the North Sea cost it more than it gained. It flies 27% further through the air than over the ground; Svalbard geese average 19% in autumn.</figcaption>
+    </figure>
+    <figure class="video">
+      <video controls preload="none" playsinline width="720" height="720" poster="../assets/images/geese-russia_spring.webp" aria-describedby="cap-ru">
+        <source src="../assets/video/geese-russia_spring.mp4" type="video/mp4">
+        <a href="../assets/video/geese-russia_spring.mp4">Download the Russia spring animation (MP4, 3.2 MB)</a>
+      </video>
+      <figcaption id="cap-ru"><strong>Russia, spring 2020 · 81 s.</strong> From the Wadden Sea to the Kanin Peninsula in 19 days. Tailwinds on the long flights, and four days of waiting out a headwind near Arkhangelsk, leave it 11% less distance through the air than over the ground: the population average in spring.</figcaption>
+    </figure>
+    <figure class="video">
+      <video controls preload="none" playsinline width="720" height="720" poster="../assets/images/geese-greenland_autumn.webp" aria-describedby="cap-gr">
+        <source src="../assets/video/geese-greenland_autumn.mp4" type="video/mp4">
+        <a href="../assets/video/geese-greenland_autumn.mp4">Download the Greenland autumn animation (MP4, 3.9 MB)</a>
+      </video>
+      <figcaption id="cap-gr"><strong>Greenland, autumn 2020 · 100 s.</strong> A month in Iceland while lows pass one after another, then a single tailwind flight of 1,070 km to Islay. It flies 14% less through the air than over the ground; Greenland geese average 12% less in autumn.</figcaption>
+    </figure>
+
+    <details class="prose">
+      <summary>Technical details</summary>
+      <p>The analysis began as a set of notebooks, one per population and step. It is being rebuilt as a single tested Python pipeline, with a configuration file per population. ERA5 hourly winds are cropped to each population's flyway and compressed losslessly, about 25 GB in all. The animations are drawn with Matplotlib and Cartopy; caption numbers come from each bird's own track.</p>
+      <p>Verhoeven, Skyllas, Duzijn et al., <em>Wind support, selectivity, and air distance during migration to and from the Arctic for three Barnacle Goose (Branta leucopsis) populations</em>. Manuscript in preparation.</p>
+    </details>
+    <p class="prose">The <a href="arctic-tern-winds.html">Arctic Terns and Atlantic Winds</a> study looked at the same question for a seabird crossing the Atlantic.</p>
+    <ul class="links"><li><a href="../projects.html">← All projects</a></li></ul>
+  </main>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+</body>
+</html>

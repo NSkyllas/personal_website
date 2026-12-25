@@ -50,6 +50,9 @@ section + section, .section-gap { margin-top: 3.8rem; }
 figure { margin: 0; }
 .figure-link { display: block; }
 img { display: block; width: 100%; height: auto; background: var(--surface); }
+.video { max-width: 720px; }
+.video + .video { margin-top: 2.4rem; }
+video { display: block; width: 100%; height: auto; background: var(--surface); }
 figcaption { margin-top: .5rem; color: var(--muted); font-size: .83rem; line-height: 1.5; }
 .meta { color: var(--muted); font: .78rem/1.6 var(--mono); }
 .areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem 1.5rem; list-style: none; padding: 0; }
