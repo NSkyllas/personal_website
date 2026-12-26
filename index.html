@@ -16,7 +16,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=d1ddff67">
+  <link rel="stylesheet" href="assets/css/style.css?v=eae8a52c">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -44,10 +44,13 @@
         <a class="pill" href="#selected">Selected work <span class="pill-icon" aria-hidden="true">↓</span></a>
       </div>
       <figure class="panel figure-panel">
-        <picture>
-        <source media="(max-width: 620px)" srcset="assets/images/arctic-tern-wind-phone.webp" width="1000" height="900">
-        <img src="assets/images/arctic-tern-wind.webp" width="1200" height="595" alt="Median drift ratio and standard deviation. Svalbard, 0.51 ± 0.18. Netherlands, 0.00 ± 0.31.">
-        </picture>
+        <div class="annotated">
+          <picture>
+          <source media="(max-width: 620px)" srcset="assets/images/arctic-tern-wind-phone.webp" width="1000" height="900">
+          <img src="assets/images/arctic-tern-wind.webp" width="1200" height="595" alt="Median drift ratio and standard deviation. Svalbard, 0.51 ± 0.18. Netherlands, 0.00 ± 0.31.">
+          </picture>
+          <svg class="annotation" viewBox="0 0 1200 595" aria-hidden="true" focusable="false"><filter id="rough-arctic-tern-wind"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter><g filter="url(#rough-arctic-tern-wind)"><path d="M985 168 C 965 200, 935 218, 904 232"/><path d="M913 219 L904 232 L920 234"/><text x="1185" y="150" text-anchor="end">drifts with the wind</text><path d="M690 418 C 655 420, 625 410, 606 390"/><path d="M621 394 L606 390 L609 406"/><text x="700" y="432" text-anchor="start">corrects for crosswind</text></g></svg>
+        </div>
         <figcaption>A drift ratio near zero indicates that birds mostly countered crosswinds. Higher positive values indicate more drift with the wind. Points show medians and whiskers show one standard deviation. <a href="https://doi.org/10.1016/j.ecochg.2023.100076">Source study</a>.</figcaption>
       </figure>
     </div>
@@ -82,10 +85,13 @@
           <ul class="tags" aria-label="Methods"><li>GIS inventory</li><li>Provenance</li><li>Cadastral parcels</li></ul>
         </div>
         <figure class="figure-panel">
-          <picture>
-          <source media="(max-width: 620px)" srcset="assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
-          <img loading="lazy" src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
-          </picture>
+          <div class="annotated">
+            <picture>
+            <source media="(max-width: 620px)" srcset="assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
+            <img loading="lazy" src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+            </picture>
+            <svg class="annotation" viewBox="0 0 1200 595" aria-hidden="true" focusable="false"><filter id="rough-kalymnos-inventory"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter><g filter="url(#rough-kalymnos-inventory)"><path d="M985 398 C 1040 360, 1035 300, 1012 268"/><path d="M1027 274 L1012 268 L1013 284"/><text x="1185" y="428" text-anchor="end">inferred from terrain,</text><text x="1185" y="468" text-anchor="end">not yet verified</text></g></svg>
+          </div>
           <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
         </figure>
       </article>
@@ -99,10 +105,13 @@
           <ul class="tags" aria-label="Methods"><li>Least-cost paths</li><li>Python</li><li>Wind fields</li></ul>
         </div>
         <figure class="figure-panel">
-          <picture>
-          <source media="(max-width: 620px)" srcset="assets/images/flyway-fit-phone.webp" width="1000" height="1180">
-          <img src="assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55." loading="lazy">
-          </picture>
+          <div class="annotated">
+            <picture>
+            <source media="(max-width: 620px)" srcset="assets/images/flyway-fit-phone.webp" width="1000" height="1180">
+            <img src="assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55." loading="lazy">
+            </picture>
+            <svg class="annotation" viewBox="0 0 1200 595" aria-hidden="true" focusable="false"><filter id="rough-flyway-fit"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter><g filter="url(#rough-flyway-fit)"><path d="M972 452 C 975 428, 1105 426, 1118 452 C 1128 478, 990 490, 968 462 C 962 452, 980 440, 1000 436"/><path d="M1150 182 C 1188 280, 1170 380, 1112 432"/><path d="M1117 417 L1112 432 L1128 429"/><text x="1185" y="122" text-anchor="end">worst fit: the model missed</text><text x="1185" y="162" text-anchor="end">a North Atlantic staging area</text></g></svg>
+          </div>
           <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
         </figure>
       </article>
@@ -116,10 +125,13 @@
           <ul class="tags" aria-label="Methods"><li>CMIP6</li><li>EC-Earth</li><li>Seasonal timing</li></ul>
         </div>
         <figure class="figure-panel">
-          <picture>
-          <source media="(max-width: 620px)" srcset="assets/images/arctic-snowmelt-phone.webp" width="1000" height="1060">
-          <img src="assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr." loading="lazy">
-          </picture>
+          <div class="annotated">
+            <picture>
+            <source media="(max-width: 620px)" srcset="assets/images/arctic-snowmelt-phone.webp" width="1000" height="1060">
+            <img src="assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr." loading="lazy">
+            </picture>
+            <svg class="annotation" viewBox="0 0 1200 595" aria-hidden="true" focusable="false"><filter id="rough-arctic-snowmelt"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter><g filter="url(#rough-arctic-snowmelt)"><path d="M862 282 C 760 322, 570 322, 458 270"/><path d="M474 268 L458 270 L467 283"/><text x="735" y="348" text-anchor="middle">≈ 4 weeks earlier</text></g></svg>
+          </div>
           <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
         </figure>
       </article>

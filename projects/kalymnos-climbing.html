@@ -16,7 +16,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/style.css?v=d1ddff67">
+  <link rel="stylesheet" href="../assets/css/style.css?v=eae8a52c">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -39,10 +39,13 @@
       <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
     </div>
     <figure class="case-figure">
-        <picture>
-          <source media="(max-width: 620px)" srcset="../assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
-          <img src="../assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
-        </picture>
+        <div class="annotated">
+          <picture>
+            <source media="(max-width: 620px)" srcset="../assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
+            <img src="../assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+          </picture>
+          <svg class="annotation" viewBox="0 0 1200 595" aria-hidden="true" focusable="false"><filter id="rough-kalymnos-inventory"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter><g filter="url(#rough-kalymnos-inventory)"><path d="M985 398 C 1040 360, 1035 300, 1012 268"/><path d="M1027 274 L1012 268 L1013 284"/><text x="1185" y="428" text-anchor="end">inferred from terrain,</text><text x="1185" y="468" text-anchor="end">not yet verified</text></g></svg>
+        </div>
         <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic. <a href="../assets/images/kalymnos-inventory.webp">Open full-size figure</a>.</figcaption>
     </figure>
     <div class="prose case-content">
