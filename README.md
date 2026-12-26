@@ -12,7 +12,7 @@ Edit the CV in `cv.html`. After any CV change, regenerate the downloadable
 version with `tools/print_cv.sh` (needs Chrome, Chromium or
 chrome-headless-shell; set `CHROME=` if it is not on the PATH). It prints
 `cv.html` to `assets/documents/cv.pdf` on A4 using the stylesheet's print
-layout, and rewrites the CV's site links to https://nskyllas.github.io/ so the
+layout, and rewrites the CV's site links to https://nskyllas.nl/ so the
 PDF does not contain local `file://` links. Do not print the CV from a local
 copy in a browser: its links would point to files on your machine.
 
@@ -28,9 +28,18 @@ so browsers fetch the new CSS instead of a cached copy.
 ## Publishing
 
 This repository is the source. It does not serve the live site.
-https://nskyllas.github.io is served by GitHub Pages from a separate
+https://nskyllas.nl is served by GitHub Pages from a separate
 repository, `NSkyllas/NSkyllas.github.io`, which holds a plain copy of this
 one. Pushing here alone does not change the live site.
+
+The custom domain is set by the `CNAME` file (`nskyllas.nl`). Keep it in this
+repository: publishing copies files with `rsync --delete`, so a `CNAME` that
+exists only in the Pages repository would be deleted and the domain switched
+off. The old address, https://nskyllas.github.io, redirects to the domain.
+DNS is managed at mijn.host: four A and four AAAA records for GitHub Pages on
+the bare domain, `www` as a CNAME to `nskyllas.github.io.`, and a
+`_github-pages-challenge-NSkyllas` TXT record that verifies the domain on
+GitHub. Leave the MX, SPF and DMARC records alone.
 
 To publish, commit and push here first, then copy the files across:
 
