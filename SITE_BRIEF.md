@@ -77,8 +77,12 @@ section wins.
 
 - Display type: League Gothic (condensed, uppercase) for page titles and section
   headings. The homepage opens with one full-width headline.
-- Footer watermark: the name in Greek, Νομικός Σκυλλάς (mixed case, stress on the
-  final alpha), in Noto Sans Display ExtraCondensed SemiBold, Greek subset only.
+- Footer watermark: the name in Greek, Νομικός Σκυλλάς, in mixed case with the
+  stress on the final alpha. Capitals (ΝΟΜΙΚΟΣ ΣΚΥΛΛΑΣ) were tried and rejected.
+  Font: Noto Sans Display ExtraCondensed SemiBold, Greek subset only, because
+  League Gothic has no Greek glyphs.
+- Project pages keep League Gothic headings like the rest of the site. Georgia
+  serif headings were tried and rejected.
 - Body type: Inter Tight. Metadata: JetBrains Mono. All fonts are self-hosted in
   `assets/fonts/` (SIL Open Font License); no requests to Google Fonts.
 - Large statement paragraphs (about 2–3rem) are used for the intro and key
@@ -89,7 +93,7 @@ section wins.
   beside the real figure in a dark rounded panel.
 - Areas of work: rounded tiles with a small rust line mark, text first.
 - Pill buttons for primary links; outlined pill tags for methods.
-- Footer: small metadata row plus a faded oversized name.
+- Footer: small metadata row plus the faded oversized Greek name.
 - Still avoided: animation, scroll effects, stock imagery, profile photo,
   skill bars, frameworks.
 
@@ -642,13 +646,15 @@ The CV page should look editorial rather than like a résumé template.
 
 Sections:
 
-- Current position
-- Experience
+- Professional profile
+- Professional experience
 - Education
+- Technical and research skills (one section, seven categories; replaces the
+  former separate expertise and tools sections)
 - Selected projects
-- Skills
-- Publications
-- Technical tools
+- Selected publications
+- Manuscripts in preparation (verified details only; no invented title,
+  journal or status)
 
 Use:
 - clear dates
