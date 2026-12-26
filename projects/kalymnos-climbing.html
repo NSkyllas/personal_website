@@ -16,7 +16,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/style.css?v=3d9f2098">
+  <link rel="stylesheet" href="../assets/css/style.css?v=d1ddff67">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -38,7 +38,7 @@
       <p class="lede">An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
       <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
     </div>
-    <figure>
+    <figure class="case-figure">
         <picture>
           <source media="(max-width: 620px)" srcset="../assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
           <img src="../assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
@@ -66,8 +66,11 @@
       <summary>Technical details</summary>
       <p>The processing design separates source records, reviewed geometries, inferred terrain candidates and derived parcel intersections. Retaining source references, review decisions and repeatable overlay steps lets reviewers trace a change back to its evidence and rerun intersections when a feature is updated.</p><p class="meta">GIS · Terrain screening · Vector overlay · Cadastral intersection</p>
     </details>
-    <ul class="links"><li><a href="../projects.html">← All projects</a></li></ul>
+    <ul class="links"><li><a class="pill" href="../projects.html">All projects <span class="pill-icon" aria-hidden="true">←</span></a></li></ul>
   </main>
-  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+  <footer class="wrap">
+    <div class="footer-row"><p class="meta">Nomikos Skyllas · Utrecht, Netherlands</p><p class="meta">Built with HTML, CSS &amp; GitHub Pages</p></div>
+    <p class="footer-name" aria-hidden="true">Nomikos Skyllas</p>
+  </footer>
 </body>
 </html>

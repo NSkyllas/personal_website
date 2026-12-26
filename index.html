@@ -16,7 +16,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=3d9f2098">
+  <link rel="stylesheet" href="assets/css/style.css?v=d1ddff67">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,88 +31,131 @@
       </nav>
     </div>
   </header>
-  <main class="wrap " id="main">
-
-    <div class="intro">
-      <h1>Nomikos Skyllas</h1>
-      <p class="subtitle">Ecology, Data &amp; Spatial Modelling</p>
-      <p class="lede">I work on ecological problems that require data, modelling, GIS and scientific computing. My work ranges from climate and movement ecology to spatial inventories, environmental data pipelines and decision-support tools.</p>
+  <main class="wrap" id="main">
+    <h1 class="giant"><span class="visually-hidden">Nomikos Skyllas — </span>Ecology · Data · Space</h1>
+    <div class="hero-sub">
+      <p class="meta">Ecological modelling <b>/</b> GIS <b>/</b> Scientific computing</p>
+      <p class="meta">Utrecht, Netherlands <b>·</b> 52.09°N 5.12°E</p>
     </div>
-    <section class="section-gap" aria-labelledby="selected">
-      <div class="section-head"><h2 id="selected">Selected work</h2><a href="projects.html">All projects →</a></div>
-    <article class="project">
-      <figure>
-        <a class="figure-link" href="projects/geese-wind.html"><img src="assets/images/geese-card.webp" width="1200" height="595" alt="Map of wind arrows over north-west Russia with one Barnacle Goose's spring 2020 route from the Baltic to the Kanin Peninsula. Caption: 2,520 km through the air for 2,840 km over the ground, 11% less."></a>
-        <figcaption>Final frame of the Russia spring animation, cropped to the map. The project page has three journeys, one per population.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Movement ecology · GPS tracking · ERA5 · In preparation</p>
-        <h3><a href="projects/geese-wind.html">Barnacle Geese and Arctic Winds</a></h3>
-        <p>How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic.</p>
+
+    <div class="duo">
+      <div class="panel paper intro-panel">
+        <p>I work on ecological problems that require data, modelling, GIS and scientific computing. My work ranges from climate and movement ecology to spatial inventories, environmental data pipelines and decision-support tools.</p>
+        <a class="pill" href="#selected">Selected work <span class="pill-icon" aria-hidden="true">↓</span></a>
       </div>
-    </article>
-    <article class="project">
-      <figure>
+      <figure class="panel figure-panel">
         <picture>
-          <source media="(max-width: 620px)" srcset="assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
-          <img src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries." loading="lazy">
+        <source media="(max-width: 620px)" srcset="assets/images/arctic-tern-wind-phone.webp" width="1000" height="900">
+        <img src="assets/images/arctic-tern-wind.webp" width="1200" height="595" alt="Median drift ratio and standard deviation. Svalbard, 0.51 ± 0.18. Netherlands, 0.00 ± 0.31.">
         </picture>
-        <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
+        <figcaption>A drift ratio near zero indicates that birds mostly countered crosswinds. Higher positive values indicate more drift with the wind. Points show medians and whiskers show one standard deviation. <a href="https://doi.org/10.1016/j.ecochg.2023.100076">Source study</a>.</figcaption>
       </figure>
-      <div class="project-copy">
-        <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
-        <h3><a href="projects/kalymnos-climbing.html">Kalymnos Climbing GIS Inventory</a></h3>
-        <p>An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
+    </div>
+
+    <section aria-labelledby="selected">
+      <div class="row">
+        <h2 id="selected">Selected<br>work</h2>
+        <p class="statement">Case studies where an ecological question became a <em>reproducible spatial or modelling workflow</em>.</p>
       </div>
-    </article>
-    <article class="project">
-      <figure>
-        <picture>
+      <div class="project-list">
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">01 — Movement ecology · In preparation</p>
+            <h3><a href="projects/geese-wind.html">Barnacle Geese<br>and Arctic Winds</a></h3>
+            <p>How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>GPS tracking</li><li>ERA5</li><li>Animation</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <a class="figure-link" href="projects/geese-wind.html"><img loading="lazy" src="assets/images/geese-card.webp" width="1200" height="595" alt="Map of wind arrows over north-west Russia with one Barnacle Goose's spring 2020 route from the Baltic to the Kanin Peninsula. Caption: 2,520 km through the air for 2,840 km over the ground, 11% less."></a>
+          <figcaption>Final frame of the Russia spring animation, cropped to the map. The project page has three journeys, one per population.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">02 — Kalymnos, Greece · 2026</p>
+            <h3><a href="projects/kalymnos-climbing.html">Kalymnos Climbing<br>GIS Inventory</a></h3>
+            <p>An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>GIS inventory</li><li>Provenance</li><li>Cadastral parcels</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
+          <source media="(max-width: 620px)" srcset="assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
+          <img loading="lazy" src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+          </picture>
+          <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">03 — Movement ecology · 2025</p>
+            <h3><a href="projects/flyway-model.html">Migratory<br>Flyway Model</a></h3>
+            <p>Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>Least-cost paths</li><li>Python</li><li>Wind fields</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
           <source media="(max-width: 620px)" srcset="assets/images/flyway-fit-phone.webp" width="1000" height="1180">
           <img src="assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55." loading="lazy">
-        </picture>
-        <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Movement ecology · Least-cost paths · 2025</p>
-        <h3><a href="projects/flyway-model.html">Migratory Flyway Model</a></h3>
-        <p>Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
-      </div>
-    </article>
-    <article class="project">
-      <figure>
-        <picture>
+          </picture>
+          <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">04 — Arctic ecology · 2026</p>
+            <h3><a href="projects/arctic-climate.html">Arctic Climate &amp;<br>Migratory Birds</a></h3>
+            <p>Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>CMIP6</li><li>EC-Earth</li><li>Seasonal timing</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
           <source media="(max-width: 620px)" srcset="assets/images/arctic-snowmelt-phone.webp" width="1000" height="1060">
           <img src="assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr." loading="lazy">
-        </picture>
-        <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Arctic ecology · CMIP6 · Seasonal timing</p>
-        <h3><a href="projects/arctic-climate.html">Arctic Climate & Migratory Birds</a></h3>
-        <p>Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
+          </picture>
+          <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
+        </figure>
+      </article>
       </div>
-    </article>
+      <div class="center"><a class="pill" href="projects.html">All projects <span class="pill-icon" aria-hidden="true">→</span></a></div>
     </section>
-    <section aria-labelledby="areas">
-      <div class="section-head"><h2 id="areas">Areas of work</h2></div>
+
+    <section class="row" aria-labelledby="areas">
+      <h2 id="areas">Areas<br>of work</h2>
       <ul class="areas">
-        <li>Ecological modelling</li><li>GIS &amp; spatial analysis</li><li>Data pipelines</li>
-        <li>Climate &amp; environmental data</li><li>Scientific computing</li><li>Decision-support tools</li>
+        <li><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M4 30c6-10 12 4 18-6s10-2 14-8"/><path d="M4 22c6-8 12 2 18-6s10 0 14-6"/><path d="M4 14c6-6 12 0 18-5s10 1 14-4"/></svg></span><div><h3>Ecological modelling</h3><p>Mechanistic and statistical models of movement and seasonal timing.</p></div></li>
+        <li><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M8 6l12 6 12-6v28l-12 6-12-6z"/><path d="M20 12v28"/><circle cx="27" cy="18" r="2.5"/></svg></span><div><h3>GIS &amp; spatial analysis</h3><p>Terrain, land parcels, provenance and spatial joins.</p></div></li>
+        <li><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="4" y="8" width="9" height="9"/><rect x="27" y="8" width="9" height="9"/><rect x="15.5" y="24" width="9" height="9"/><path d="M13 12.5h14M8.5 17v11.5h7M31.5 17v11.5h-7"/></svg></span><div><h3>Data pipelines</h3><p>Reproducible processing from raw sources to outputs.</p></div></li>
+        <li><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M4 26c4 0 4-6 8-6s4 6 8 6 4-6 8-6 4 6 8 6"/><path d="M4 18c4 0 4-6 8-6s4 6 8 6 4-6 8-6 4 6 8 6"/></svg></span><div><h3>Climate &amp; environmental data</h3><p>ERA5 reanalysis, CMIP6 and EC-Earth simulations.</p></div></li>
+        <li><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M14 10l-8 10 8 10M26 10l8 10-8 10M22 8l-4 24"/></svg></span><div><h3>Scientific computing</h3><p>Python, R and large gridded datasets.</p></div></li>
+        <li><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="8" cy="20" r="3"/><circle cx="32" cy="10" r="3"/><circle cx="32" cy="30" r="3"/><path d="M11 20h8l10-9M19 20l10 9"/></svg></span><div><h3>Decision-support tools</h3><p>Outputs people can review, audit and act on.</p></div></li>
       </ul>
     </section>
-    <section aria-labelledby="background">
-      <div class="section-head"><h2 id="background">Professional background</h2></div>
-      <p class="prose">My work at Regelink Ecologie &amp; Landschap focuses on applied ecology. My doctoral research at the University of Groningen brought climate modelling and movement ecology together to study Arctic migratory birds. I now bring that quantitative and spatial experience to practical ecological questions.</p>
-      <ul class="links">
-        <li><a href="cv.html">View CV</a></li>
-        <li><a href="assets/documents/cv.pdf" download>Download CV as PDF</a></li>
-        <li><a href="https://github.com/NSkyllas">GitHub</a></li>
-        <li><a href="https://nl.linkedin.com/in/nomikos-skyllas">LinkedIn</a></li>
-        <li><a href="mailto:n.skyllas@rug.nl">Email</a></li>
-      </ul>
+
+    <section class="row" aria-labelledby="background">
+      <h2 id="background">Back&shy;ground</h2>
+      <div>
+        <p class="statement">My work at Regelink Ecologie &amp; Landschap focuses on applied ecology. My doctoral research at the University of Groningen brought <em>climate modelling and movement ecology</em> together to study Arctic migratory birds. I now bring that quantitative and spatial experience to practical ecological questions.</p>
+        <ul class="links">
+          <li><a class="pill" href="cv.html">View CV <span class="pill-icon" aria-hidden="true">→</span></a></li>
+          <li><a class="pill" href="assets/documents/cv.pdf" download>Download CV as PDF <span class="pill-icon" aria-hidden="true">↓</span></a></li>
+          <li><a class="pill" href="https://github.com/NSkyllas">GitHub <span class="pill-icon" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://nl.linkedin.com/in/nomikos-skyllas">LinkedIn <span class="pill-icon" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="mailto:n.skyllas@rug.nl">Email <span class="pill-icon" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
     </section>
   </main>
-  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+  <footer class="wrap">
+    <div class="footer-row"><p class="meta">Nomikos Skyllas · Utrecht, Netherlands</p><p class="meta">Built with HTML, CSS &amp; GitHub Pages</p></div>
+    <p class="footer-name" aria-hidden="true">Nomikos Skyllas</p>
+  </footer>
 </body>
 </html>

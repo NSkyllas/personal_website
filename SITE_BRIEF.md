@@ -44,6 +44,30 @@ Avoid presenting Nomikos primarily as:
 
 ---
 
+# 2a. Design revision (December 2026)
+
+The original v1 design was too quiet. The site now uses a bolder editorial
+direction. Where this section conflicts with sections 3, 5, 6 or 7, this
+section wins.
+
+- Display type: League Gothic (condensed, uppercase) for page titles and section
+  headings. The homepage opens with one full-width headline.
+- Body type: Inter Tight. Metadata: JetBrains Mono. All fonts are self-hosted in
+  `assets/fonts/` (SIL Open Font License); no requests to Google Fonts.
+- Large statement paragraphs (about 2–3rem) are used for the intro and key
+  section text.
+- Split sections: display heading on the left, content on the right, separated by
+  thin dividers. Project pages and the CV use the same split.
+- Project rows: a warm off-white panel (kicker, title, summary, method tags)
+  beside the real figure in a dark rounded panel.
+- Areas of work: rounded tiles with a small rust line mark, text first.
+- Pill buttons for primary links; outlined pill tags for methods.
+- Footer: small metadata row plus a faded oversized name.
+- Still avoided: animation, scroll effects, stock imagery, profile photo,
+  skill bars, frameworks.
+
+---
+
 # 3. Overall visual direction
 
 The visual direction should be:

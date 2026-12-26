@@ -16,7 +16,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=3d9f2098">
+  <link rel="stylesheet" href="assets/css/style.css?v=d1ddff67">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,80 +31,97 @@
       </nav>
     </div>
   </header>
-  <main class="wrap " id="main">
-
+  <main class="wrap" id="main">
     <h1>Projects</h1>
     <p class="lede">Case studies in spatial inventories, movement ecology and Arctic climate.</p>
-    <div class="section-gap">
-    <article class="project">
-      <figure>
-        <a class="figure-link" href="projects/geese-wind.html"><img src="assets/images/geese-card.webp" width="1200" height="595" alt="Map of wind arrows over north-west Russia with one Barnacle Goose's spring 2020 route from the Baltic to the Kanin Peninsula. Caption: 2,520 km through the air for 2,840 km over the ground, 11% less."></a>
-        <figcaption>Final frame of the Russia spring animation, cropped to the map. The project page has three journeys, one per population.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Movement ecology · GPS tracking · ERA5 · In preparation</p>
-        <h2><a href="projects/geese-wind.html">Barnacle Geese and Arctic Winds</a></h2>
-        <p>How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic.</p>
-      </div>
-    </article>
-    <article class="project">
-      <figure>
-        <picture>
+    <div class="project-list">
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">01 — Movement ecology · In preparation</p>
+            <h2><a href="projects/geese-wind.html">Barnacle Geese<br>and Arctic Winds</a></h2>
+            <p>How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>GPS tracking</li><li>ERA5</li><li>Animation</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <a class="figure-link" href="projects/geese-wind.html"><img src="assets/images/geese-card.webp" width="1200" height="595" alt="Map of wind arrows over north-west Russia with one Barnacle Goose's spring 2020 route from the Baltic to the Kanin Peninsula. Caption: 2,520 km through the air for 2,840 km over the ground, 11% less."></a>
+          <figcaption>Final frame of the Russia spring animation, cropped to the map. The project page has three journeys, one per population.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">02 — Kalymnos, Greece · 2026</p>
+            <h2><a href="projects/kalymnos-climbing.html">Kalymnos Climbing<br>GIS Inventory</a></h2>
+            <p>An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>GIS inventory</li><li>Provenance</li><li>Cadastral parcels</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
           <source media="(max-width: 620px)" srcset="assets/images/kalymnos-inventory-phone.webp" width="1000" height="1150">
-          <img src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
-        </picture>
-        <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
-        <h2><a href="projects/kalymnos-climbing.html">Kalymnos Climbing GIS Inventory</a></h2>
-        <p>An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
-      </div>
-    </article>
-    <article class="project">
-      <figure>
-        <picture>
+          <img loading="lazy" src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+          </picture>
+          <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">03 — Movement ecology · 2025</p>
+            <h2><a href="projects/flyway-model.html">Migratory<br>Flyway Model</a></h2>
+            <p>Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>Least-cost paths</li><li>Python</li><li>Wind fields</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
           <source media="(max-width: 620px)" srcset="assets/images/flyway-fit-phone.webp" width="1000" height="1180">
           <img src="assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55." loading="lazy">
-        </picture>
-        <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Movement ecology · Least-cost paths · 2025</p>
-        <h2><a href="projects/flyway-model.html">Migratory Flyway Model</a></h2>
-        <p>Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
-      </div>
-    </article>
-    <article class="project">
-      <figure>
-        <picture>
+          </picture>
+          <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">04 — Arctic ecology · 2026</p>
+            <h2><a href="projects/arctic-climate.html">Arctic Climate &amp;<br>Migratory Birds</a></h2>
+            <p>Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>CMIP6</li><li>EC-Earth</li><li>Seasonal timing</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
           <source media="(max-width: 620px)" srcset="assets/images/arctic-snowmelt-phone.webp" width="1000" height="1060">
           <img src="assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr." loading="lazy">
-        </picture>
-        <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Arctic ecology · CMIP6 · Seasonal timing</p>
-        <h2><a href="projects/arctic-climate.html">Arctic Climate & Migratory Birds</a></h2>
-        <p>Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
-      </div>
-    </article>
-    <article class="project">
-      <figure>
-        <picture>
+          </picture>
+          <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
+        </figure>
+      </article>
+      <article class="project-row">
+        <div class="project-copy">
+          <div>
+            <p class="kicker">05 — Movement ecology · 2023</p>
+            <h2><a href="projects/arctic-tern-winds.html">Arctic Terns<br>and Atlantic Winds</a></h2>
+            <p>Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.</p>
+          </div>
+          <ul class="tags" aria-label="Methods"><li>ERA5</li><li>CMIP6</li><li>Tracking data</li></ul>
+        </div>
+        <figure class="figure-panel">
+          <picture>
           <source media="(max-width: 620px)" srcset="assets/images/arctic-tern-wind-phone.webp" width="1000" height="900">
           <img src="assets/images/arctic-tern-wind.webp" width="1200" height="595" alt="Median drift ratio and standard deviation. Svalbard, 0.51 ± 0.18. Netherlands, 0.00 ± 0.31." loading="lazy">
-        </picture>
-        <figcaption>A drift ratio near zero indicates that birds mostly countered crosswinds. Higher positive values indicate more drift with the wind. Points show medians and whiskers show one standard deviation. <a href="https://doi.org/10.1016/j.ecochg.2023.100076">Source study</a>.</figcaption>
-      </figure>
-      <div class="project-copy">
-        <p class="meta">Movement ecology · ERA5 · CMIP6 · 2023</p>
-        <h2><a href="projects/arctic-tern-winds.html">Arctic Terns and Atlantic Winds</a></h2>
-        <p>Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.</p>
-      </div>
-    </article>
+          </picture>
+          <figcaption>A drift ratio near zero indicates that birds mostly countered crosswinds. Higher positive values indicate more drift with the wind. Points show medians and whiskers show one standard deviation. <a href="https://doi.org/10.1016/j.ecochg.2023.100076">Source study</a>.</figcaption>
+        </figure>
+      </article>
     </div>
   </main>
-  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
+  <footer class="wrap">
+    <div class="footer-row"><p class="meta">Nomikos Skyllas · Utrecht, Netherlands</p><p class="meta">Built with HTML, CSS &amp; GitHub Pages</p></div>
+    <p class="footer-name" aria-hidden="true">Nomikos Skyllas</p>
+  </footer>
 </body>
 </html>
