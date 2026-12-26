@@ -16,7 +16,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/style.css?v=b44bf9b8">
+  <link rel="stylesheet" href="../assets/css/style.css?v=c49a7f27">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -37,6 +37,7 @@
       <h1>Migratory Flyway Model</h1>
       <p class="lede">Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
       <p class="meta">Movement ecology · Least-cost paths · 2025</p>
+      <p class="meta">Published in <em>Global Ecology and Biogeography</em> (2025) · Skyllas, Verhoeven, Loonen &amp; Bintanja</p>
     </div>
     <figure class="case-figure">
         <div class="annotated">
@@ -56,8 +57,10 @@
         <p>A shorter route can save time, but a detour may offer favourable winds or feeding opportunities. This study tested how those trade-offs explain the paths of Arctic terns travelling across the Atlantic.</p>
       </section>
       <section>
-        <h2>Comparing simulations with tracking data</h2>
-        <p>The model assigned costs to travel distance, wind support, crosswinds and food availability, then searched for routes with the lowest total cost<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle"><span class="sidenote">Least-cost path modelling: every step across a gridded map has a cost, and the route is the path with the smallest total.</span> under different weights. Simulated routes were compared with tracking data from Arctic terns breeding in Svalbard and the Netherlands.<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle"><span class="sidenote">Routes were compared with the median tracked longitude in each 10° band of latitude.</span></p>
+        <h2>Modelling approach</h2>
+        <p>This project explored how different combinations of wind assistance, travel distance and food availability influence the migration routes of Arctic terns.</p>
+        <p>I developed and evaluated least-cost path simulations<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle"><span class="sidenote">Least-cost path modelling: every step across a gridded map has a cost, and the route is the path with the smallest total. Here the costs were travel distance, wind support, crosswinds and food availability, weighted differently in each simulation.</span> under alternative environmental and behavioural assumptions, comparing simulated routes with observed migration patterns.<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle"><span class="sidenote">Simulated routes were compared with tracking data from Arctic terns breeding in Svalbard and the Netherlands, using the median tracked longitude in each 10° band of latitude.</span> Statistical modelling was used to estimate flight characteristics and assess the consequences of different route choices.</p>
+        <p>An important part of the analysis was identifying where the model failed to reproduce observed behaviour. These discrepancies helped reveal limitations in the representation of staging areas and highlighted the importance of ecological information beyond the environmental variables included in the model.</p>
       </section>
       <section>
         <h2>What the comparison showed</h2>

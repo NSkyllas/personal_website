@@ -19,28 +19,53 @@ The core goal is to show **real work, methods, outputs, and technical depth** th
 
 ---
 
-# 2. Positioning
+# 2. Positioning (revised December 2026)
 
 Primary identity:
 
 **Nomikos Skyllas**  
-**Ecology, Data & Spatial Modelling**
+**Environmental scientist · Ecological modelling · Scientific computing**
 
-The site should communicate that Nomikos works on ecological problems that require a combination of:
+The visual heading stays "Ecology · Data · Space". The page title keeps
+"Ecology, Data & Spatial Modelling".
 
-- ecological understanding
-- quantitative modelling
-- spatial analysis
-- data engineering
-- scientific computing
+Nomikos is a scientist who develops computational methods and applies them to
+real ecological problems. The site supports two overlapping career directions:
 
-The PhD and academic background should strengthen credibility, but should not dominate the site's identity.
+1. Academic research positions in climate science, quantitative ecology,
+   movement ecology and environmental modelling.
+2. Applied scientific positions in ecological data science, environmental
+   modelling, scientific software and methodological development.
 
-Avoid presenting Nomikos primarily as:
-- an academic researcher
-- a climate scientist only
-- a software developer only
+Background to convey:
+
+- PhD at the University of Groningen, in collaboration with KNMI (completed
+  2026): climate models and Arctic migratory birds, movement ecology, wind and
+  migration modelling, least-cost flyways, climate variability, seasonal timing
+  and uncertainty.
+- Regelink Ecologie & Landschap since September 2025: quantitative ecology,
+  ecological and statistical modelling, spatial analysis and GIS, statistical
+  methodology, scientific computing, environmental data processing and
+  reusable tools and workflows.
+
+The doctoral research and the applied work should read as one trajectory.
+
+Do not present Nomikos primarily as:
+- a generic software developer
+- a GIS technician
+- an IT manager
+- a business consultant
 - a generic data scientist
+
+Describe the Regelink role through actual responsibilities. Do not invent job
+titles, management or leadership roles, budgets, supervision or client
+ownership, and do not present planned work as completed. Section 21 (employer
+privacy) still applies to project material.
+
+On project pages, keep published research, manuscripts in preparation and
+independent projects clearly distinguished. State individual contribution only
+where it is established; author lists and publication venues come from the
+publisher record.
 
 ---
 
@@ -697,7 +722,7 @@ The portfolio should demonstrate capability without explicit sales language.
 # 21. Employer privacy rules
 
 Regelink Ecologie & Landschap may be mentioned in:
-- CV
+- CV (including a general description of responsibilities)
 - professional background
 - experience
 
