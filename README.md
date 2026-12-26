@@ -8,9 +8,13 @@ in sync with the corresponding case studies when editing. The two research
 figures use values from the studies cited in their captions. The Kalymnos visual
 is a schematic and contains no inventory locations or cadastral data.
 
-Edit the CV in `cv.html`. When updating the downloadable version, print the CV
-page to PDF with browser headers and footers disabled and save it as
-`assets/documents/cv.pdf`. The stylesheet includes a print layout.
+Edit the CV in `cv.html`. After any CV change, regenerate the downloadable
+version with `tools/print_cv.sh` (needs Chrome, Chromium or
+chrome-headless-shell; set `CHROME=` if it is not on the PATH). It prints
+`cv.html` to `assets/documents/cv.pdf` on A4 using the stylesheet's print
+layout, and rewrites the CV's site links to https://nskyllas.github.io/ so the
+PDF does not contain local `file://` links. Do not print the CV from a local
+copy in a browser: its links would point to files on your machine.
 
 Figures have phone versions (`assets/images/*-phone.webp`) that pages serve
 below 620px. Redraw them with `python tools/phone_figs.py` after changing a
