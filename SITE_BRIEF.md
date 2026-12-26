@@ -77,6 +77,8 @@ section wins.
 
 - Display type: League Gothic (condensed, uppercase) for page titles and section
   headings. The homepage opens with one full-width headline.
+- Footer watermark: the name in Greek, Νομικός Σκυλλάς (mixed case, stress on the
+  final alpha), in Noto Sans Display ExtraCondensed SemiBold, Greek subset only.
 - Body type: Inter Tight. Metadata: JetBrains Mono. All fonts are self-hosted in
   `assets/fonts/` (SIL Open Font License); no requests to Google Fonts.
 - Large statement paragraphs (about 2–3rem) are used for the intro and key
