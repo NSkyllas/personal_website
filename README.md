@@ -8,14 +8,6 @@ in sync with the corresponding case studies when editing. The two research
 figures use values from the studies cited in their captions. The Kalymnos visual
 is a schematic and contains no inventory locations or cadastral data.
 
-Edit the CV in `cv.html`. After any CV change, regenerate the downloadable
-version with `tools/print_cv.sh` (needs Chrome, Chromium or
-chrome-headless-shell; set `CHROME=` if it is not on the PATH). It prints
-`cv.html` to `assets/documents/cv.pdf` on A4 using the stylesheet's print
-layout, and rewrites the CV's site links to https://nskyllas.nl/ so the
-PDF does not contain local `file://` links. Do not print the CV from a local
-copy in a browser: its links would point to files on your machine.
-
 Figures have phone versions (`assets/images/*-phone.webp`) that pages serve
 below 620px. Redraw them with `python tools/phone_figs.py` after changing a
 figure's data or style (needs matplotlib). `tools/` is kept out of the
@@ -24,6 +16,29 @@ published site through `.gitattributes`.
 After editing `assets/css/style.css`, update the `?v=` tag on every page's
 stylesheet link to the first 8 characters of `sha1sum assets/css/style.css`,
 so browsers fetch the new CSS instead of a cached copy.
+
+## CV
+
+Edit the CV in `cv.html` and `nl/cv.html`. After any CV change, regenerate the
+downloadable versions with `tools/print_cv.sh` (needs Chrome, Chromium or
+chrome-headless-shell; set `CHROME=` if it is not on the PATH). It prints
+`cv.html` to `assets/documents/cv.pdf` and `nl/cv.html` to
+`assets/documents/cv-nl.pdf` (`tools/print_cv.sh en` or `nl` prints one) on
+A4 using the stylesheet's print layout, and rewrites the CV's site links to https://nskyllas.nl/ so the
+PDF does not contain local `file://` links. Do not print the CV from a local
+copy in a browser: its links would point to files on your machine.
+
+## Dutch version
+
+The homepage, projects overview, CV and contact page have Dutch versions in
+`nl/` (https://nskyllas.nl/nl/). The five project case studies are English
+only; the Dutch pages say so and link to them. Each page pair is linked with
+`hreflang` alternates in the head and an EN | NL switch at the end of the
+navigation (`a.lang`); the English case studies' NL switch goes to
+`nl/projects.html`. When you change text on one language's page, change the
+other one too. The figure images have English labels baked in; only the
+hand-drawn annotations and captions are translated. The Dutch headline is
+longer, so `html[lang="nl"] .giant` has its own font size.
 
 ## Publishing
 

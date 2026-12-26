@@ -94,6 +94,8 @@ section wins.
 - Areas of work: rounded tiles with a small rust line mark, text first.
 - Pill buttons for primary links; outlined pill tags for methods.
 - Footer: small metadata row plus the faded oversized Greek name.
+- Languages: English at `/`, Dutch at `/nl/` (homepage, projects overview, CV,
+  contact; case studies English only). EN | NL switch at the end of the nav.
 - Still avoided: animation, scroll effects, stock imagery, profile photo,
   skill bars, frameworks.
 
