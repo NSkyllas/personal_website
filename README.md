@@ -27,7 +27,9 @@ in `tools/structured_data.py`, which writes them into all pages
 affiliation, a profile link or a page title. A new page needs a line in its
 `PAGES` table.
 
-`llms.txt` is a short guide to the site for AI systems, `sitemap.xml` lists the
+`publications.bib` (linked from the CV) and the Publications section of
+`llms.txt` are also written by that script, with one approved sentence per
+paper on what it found. `llms.txt` is a short guide to the site for AI systems, `sitemap.xml` lists the
 pages for search engines and `robots.txt` points to the sitemap. Update them
 when you add a page or publication, and update `lastmod` in the sitemap.
 
