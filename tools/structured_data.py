@@ -53,6 +53,7 @@ PERSON = {
         "https://orcid.org/0000-0003-2273-2280",
         "https://github.com/NSkyllas",
         "https://nl.linkedin.com/in/nomikos-skyllas",
+        "https://www.researchgate.net/profile/Nomikos-Skyllas",
     ],
 }
 

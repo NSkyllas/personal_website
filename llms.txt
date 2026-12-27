@@ -10,6 +10,7 @@ The site has English pages, with Dutch versions of the main pages under /nl/. Ev
 - [CV](https://nskyllas.nl/cv.html): experience, education, skills and publications
 - [Contact](https://nskyllas.nl/contact.html): email, GitHub and LinkedIn
 - [ORCID 0000-0003-2273-2280](https://orcid.org/0000-0003-2273-2280)
+- [ResearchGate](https://www.researchgate.net/profile/Nomikos-Skyllas)
 
 ## Projects
 
