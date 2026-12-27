@@ -17,6 +17,20 @@ After editing `assets/css/style.css`, update the `?v=` tag on every page's
 stylesheet link to the first 8 characters of `sha1sum assets/css/style.css`,
 so browsers fetch the new CSS instead of a cached copy.
 
+## Structured data for search engines and AI tools
+
+Every page has a schema.org JSON-LD block in its head, between
+`<!-- jsonld:start -->` and `<!-- jsonld:end -->`. Do not edit those blocks by
+hand: the person, publications, thesis, dataset and notebooks are typed in once
+in `tools/structured_data.py`, which writes them into all pages
+(`python3 tools/structured_data.py`). Run it after changing a publication, an
+affiliation, a profile link or a page title. A new page needs a line in its
+`PAGES` table.
+
+`llms.txt` is a short guide to the site for AI systems, `sitemap.xml` lists the
+pages for search engines and `robots.txt` points to the sitemap. Update them
+when you add a page or publication, and update `lastmod` in the sitemap.
+
 ## CV
 
 Edit the CV in `cv.html` and `nl/cv.html`. After any CV change, regenerate the

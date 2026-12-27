@@ -1,0 +1,32 @@
+# Nomikos Skyllas
+
+> Environmental scientist working on ecological modelling, climate–ecology interactions, spatial analysis and scientific computing. PhD from the University of Groningen (2021–2026, with KNMI) on climate models and Arctic migratory birds. Since September 2025 at Regelink Ecologie & Landschap (Netherlands), working on ecological modelling, statistical methodology and geospatial analysis. Based in Utrecht.
+
+The site has English pages, with Dutch versions of the main pages under /nl/. Every page carries schema.org JSON-LD that lists the person, publications, datasets and code. Results summarised on the project pages come from the publications they cite: cite the publication, not the website.
+
+## Profile
+
+- [Home](https://nskyllas.nl/): research focus and selected projects
+- [CV](https://nskyllas.nl/cv.html): experience, education, skills and publications
+- [Contact](https://nskyllas.nl/contact.html): email, GitHub and LinkedIn
+
+## Projects
+
+- [Barnacle Geese and Arctic Winds](https://nskyllas.nl/projects/geese-wind.html): How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic, from GPS tracks and ERA5 winds. Manuscript in preparation (Verhoeven, Skyllas, Duzijn et al.).
+- [Migratory Flyway Model](https://nskyllas.nl/projects/flyway-model.html): Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.
+- [Arctic Climate & Migratory Birds](https://nskyllas.nl/projects/arctic-climate.html): Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.
+- [Arctic Terns and Atlantic Winds](https://nskyllas.nl/projects/arctic-tern-winds.html): Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.
+- [Kalymnos Climbing GIS Inventory](https://nskyllas.nl/projects/kalymnos-climbing.html): An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.
+
+## Publications
+
+- [Changes in temperature, rainfall and snow cover during the reproductive season of Arctic-breeding birds](https://doi.org/10.1007/s00484-026-03348-5): Skyllas, Tsakali, Linssen, Lameris, Nolet & Bintanja (2026), International Journal of Biometeorology 70(11), 280.
+- [Nutrient Peak Shifts in the Arctic: Implications for Migratory Herbivores Under Climate Change](https://doi.org/10.1111/jbi.70168): Skyllas, Limpens, Lameris, Nolet & Bintanja (2026), Journal of Biogeography 53(2), e70168.
+- [Simulating and Analysing Seabird Flyways: An Approach Combining Least-Cost Path Modelling and Machine Learning](https://doi.org/10.1111/geb.70016): Skyllas, Verhoeven, Loonen & Bintanja (2025), Global Ecology and Biogeography 34(2), e70016. Data: https://doi.org/10.5281/zenodo.14825746. Notebooks: https://doi.org/10.5281/zenodo.14825789.
+- [Arctic tern flyways and the changing Atlantic Ocean wind patterns](https://doi.org/10.1016/j.ecochg.2023.100076): Skyllas, Loonen & Bintanja (2023), Climate Change Ecology 6, 100076.
+- [Climate Models and Arctic Migratory Birds](https://research.rug.nl/nl/publications/climate-models-and-arctic-migratory-birds-bridging-scales-variabi/): doctoral thesis, University of Groningen (2026).
+
+## Optional
+
+- [Code on GitHub](https://github.com/NSkyllas)
+- [Nederlandstalige versie](https://nskyllas.nl/nl/)
