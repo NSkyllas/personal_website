@@ -132,7 +132,7 @@ WORKS = dict([
 WORKS["thesis"] = {
     "@type": "Thesis",
     "@id": "https://research.rug.nl/nl/publications/climate-models-and-arctic-migratory-birds-bridging-scales-variabi/",
-    "name": "Climate Models and Arctic Migratory Birds",
+    "name": "Climate Models and Arctic Migratory Birds: Bridging Scales, Variability, and Uncertainty at the Climate-Ecology Interface",
     "author": ME,
     "datePublished": "2026",
     "inSupportOf": "PhD",
