@@ -174,9 +174,9 @@ WORKS["flyway-code"] = {
 SUMMARIES = {
     "ijb2026": "In idealised EC-Earth simulations with doubled CO₂ (about 6 °C of global "
                "warming), the Arctic snow-free season lengthens by about two months (snowmelt "
-               "28 days earlier, snow onset 36 days later), while extremely wet days become up "
-               "to sixteen times more frequent, so a longer breeding season comes with more "
-               "exposure to rainfall extremes.",
+               "28 days earlier, snow onset 36 days later), while extremely wet days in the "
+               "breeding season become two to six times more frequent depending on the region, "
+               "so a longer breeding season comes with more exposure to rainfall extremes.",
     "jae2026": "At four Arctic colonies, Little Auks hatched earlier in years when snow melted "
                "earlier at the breeding site, showing that a land-based cue, access to "
                "snow-free nesting crevices, shapes the breeding timing of this marine bird.",
@@ -184,9 +184,10 @@ SUMMARIES = {
                "across most of the Arctic, by up to 19 days in European and western Russian "
                "tundra by 2100, so several long-distance migratory birds may be mismatched "
                "with it by mid-century.",
-    "srep2025": "Across several climate models, Arctic sea ice thickness and air temperature "
-                "are projected to emerge from natural variability first (around 2033–2051), "
-                "followed by sea ice cover and, after 2077, precipitation.",
+    "srep2025": "Across 15 climate models under a high-emissions scenario (SSP5-8.5), Arctic "
+                "sea ice thickness and air temperature are projected to emerge from natural "
+                "variability first (around 2033–2051), followed by sea ice cover and, from 2077, "
+                "rainfall and total precipitation.",
     "geb2025": "A least-cost model reproduced most tracked Arctic tern flyways across the "
                "Atlantic (median error about 530 km): Svalbard terns' routes were best "
                "explained by wind support and minimised effort, while Dutch terns' routes "
