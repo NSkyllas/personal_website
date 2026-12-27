@@ -47,7 +47,10 @@ PERSON = {
         "Spatial analysis", "GIS", "Least-cost path modelling",
         "Climate model simulations", "ERA5", "Scientific computing", "Python", "R",
     ],
+    "identifier": {"@type": "PropertyValue", "propertyID": "ORCID",
+                   "value": "0000-0003-2273-2280"},
     "sameAs": [
+        "https://orcid.org/0000-0003-2273-2280",
         "https://github.com/NSkyllas",
         "https://nl.linkedin.com/in/nomikos-skyllas",
     ],
