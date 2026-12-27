@@ -108,6 +108,18 @@ WORKS = dict([
             ["me", "M. J. J. E. Loonen", "R. Bintanja"],
             "2023", "Climate Change Ecology", "6", None, "100076",
             "10.1016/j.ecochg.2023.100076"),
+    article("srep2025",
+            "The time of emergence of Arctic warming, wetting and sea ice melting",
+            ["N. Tsakali", "M. Kolbe", "R. Bintanja", "me"],
+            "2025", "Scientific Reports", "15", None, "12626",
+            "10.1038/s41598-025-96607-1"),
+    article("geo2019",
+            "Validation of Stratification-Driven Phytoplankton Biomass and Nutrient "
+            "Concentrations in the Northeast Atlantic Ocean as Simulated by EC-Earth",
+            ["me", "R. Bintanja", "A. G. J. Buma", "C. P. D. Brussaard", "M. Gröger",
+             "J. Hieronymus", "W. H. van de Poll"],
+            "2019", "Geosciences", "9", "10", "450",
+            "10.3390/geosciences9100450"),
 ])
 WORKS["thesis"] = {
     "@type": "Thesis",
@@ -148,7 +160,7 @@ WORKS["flyway-code"] = {
     "url": "https://doi.org/10.5281/zenodo.14825789",
 }
 
-ALL_PUBS = ["ijb2026", "jbi2026", "geb2025", "cce2023", "thesis"]
+ALL_PUBS = ["ijb2026", "jbi2026", "srep2025", "geb2025", "cce2023", "geo2019", "thesis"]
 
 # page -> (schema.org page type, works the page presents)
 PAGES = {

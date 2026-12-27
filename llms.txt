@@ -24,8 +24,10 @@ The site has English pages, with Dutch versions of the main pages under /nl/. Ev
 
 - [Changes in temperature, rainfall and snow cover during the reproductive season of Arctic-breeding birds](https://doi.org/10.1007/s00484-026-03348-5): Skyllas, Tsakali, Linssen, Lameris, Nolet & Bintanja (2026), International Journal of Biometeorology 70(11), 280.
 - [Nutrient Peak Shifts in the Arctic: Implications for Migratory Herbivores Under Climate Change](https://doi.org/10.1111/jbi.70168): Skyllas, Limpens, Lameris, Nolet & Bintanja (2026), Journal of Biogeography 53(2), e70168.
+- [The time of emergence of Arctic warming, wetting and sea ice melting](https://doi.org/10.1038/s41598-025-96607-1): Tsakali, Kolbe, Bintanja & Skyllas (2025), Scientific Reports 15, 12626.
 - [Simulating and Analysing Seabird Flyways: An Approach Combining Least-Cost Path Modelling and Machine Learning](https://doi.org/10.1111/geb.70016): Skyllas, Verhoeven, Loonen & Bintanja (2025), Global Ecology and Biogeography 34(2), e70016. Data: https://doi.org/10.5281/zenodo.14825746. Notebooks: https://doi.org/10.5281/zenodo.14825789.
 - [Arctic tern flyways and the changing Atlantic Ocean wind patterns](https://doi.org/10.1016/j.ecochg.2023.100076): Skyllas, Loonen & Bintanja (2023), Climate Change Ecology 6, 100076.
+- [Validation of Stratification-Driven Phytoplankton Biomass and Nutrient Concentrations in the Northeast Atlantic Ocean as Simulated by EC-Earth](https://doi.org/10.3390/geosciences9100450): Skyllas, Bintanja, Buma, Brussaard, Gröger, Hieronymus & van de Poll (2019), Geosciences 9(10), 450.
 - [Climate Models and Arctic Migratory Birds](https://research.rug.nl/nl/publications/climate-models-and-arctic-migratory-birds-bridging-scales-variabi/): doctoral thesis, University of Groningen (2026).
 
 ## Optional
