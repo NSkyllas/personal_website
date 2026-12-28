@@ -86,6 +86,10 @@ section wins.
   hidden in print. Generated from synthetic terrain by `tools/contours.py`.
   A Voronoi cell mesh with leaf veins was mocked up and not chosen.
 - Language switch (NL/EN) sits next to the name, not in the tab row.
+- Case studies for every first- or last-author paper; the thesis page summarises
+  chapter 1 (introduction) and chapter 6 (synthesis). Co-authored papers the
+  user did not lead get a brief mention instead (Little Auk, on the Arctic
+  climate page). Figures for the 2019 and 2025 pages: `tools/paper_figs.py`.
 - Homepage coordinates are rounded (52°N 5°E); the city stays.
 - Project pages keep League Gothic headings like the rest of the site. Georgia
   serif headings were tried and rejected.

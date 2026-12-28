@@ -19,6 +19,9 @@ The site has English pages, with Dutch versions of the main pages under /nl/. Ev
 - [Arctic Climate & Migratory Birds](https://nskyllas.nl/projects/arctic-climate.html): Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.
 - [Arctic Terns and Atlantic Winds](https://nskyllas.nl/projects/arctic-tern-winds.html): Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.
 - [Kalymnos Climbing GIS Inventory](https://nskyllas.nl/projects/kalymnos-climbing.html): An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.
+- [Climate Models and Arctic Migratory Birds](https://nskyllas.nl/projects/phd-thesis.html): The PhD thesis's introduction and synthesis: how to turn climate-model output into ecological understanding.
+- [When Arctic Change Emerges](https://nskyllas.nl/projects/arctic-emergence.html): When Arctic temperature, sea ice and rainfall leave the range of natural variability (Tsakali et al., 2025).
+- [North Atlantic Phytoplankton in EC-Earth](https://nskyllas.nl/projects/north-atlantic-bloom.html): Validating the subpolar spring bloom in EC-Earth against cruise and satellite data (Skyllas et al., 2019).
 
 ## Publications
 

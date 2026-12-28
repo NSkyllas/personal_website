@@ -216,11 +216,14 @@ PAGES = {
     "nl/contact.html": ("ContactPage", []),
     "projects.html": ("CollectionPage", []),
     "nl/projects.html": ("CollectionPage", []),
-    "projects/arctic-climate.html": ("WebPage", ["ijb2026", "jbi2026", "thesis"]),
+    "projects/arctic-climate.html": ("WebPage", ["ijb2026", "jbi2026", "thesis", "jae2026"]),
     "projects/arctic-tern-winds.html": ("WebPage", ["cce2023"]),
     "projects/flyway-model.html": ("WebPage", ["geb2025", "flyway-data", "flyway-code"]),
     "projects/geese-wind.html": ("WebPage", []),
     "projects/kalymnos-climbing.html": ("WebPage", []),
+    "projects/north-atlantic-bloom.html": ("WebPage", ["geo2019"]),
+    "projects/arctic-emergence.html": ("WebPage", ["srep2025"]),
+    "projects/phd-thesis.html": ("WebPage", ["thesis", "cce2023", "geb2025", "jbi2026", "ijb2026"]),
 }
 
 
