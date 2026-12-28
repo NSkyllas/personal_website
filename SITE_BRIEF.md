@@ -81,6 +81,12 @@ section wins.
   stress on the final alpha. Capitals (ΝΟΜΙΚΟΣ ΣΚΥΛΛΑΣ) were tried and rejected.
   Font: Noto Sans Display ExtraCondensed SemiBold, Greek subset only, because
   League Gothic has no Greek glyphs.
+- Background: faint topographic contour lines (`assets/images/contours.svg`,
+  7% opacity) behind the top of every page, fading out below the header area;
+  hidden in print. Generated from synthetic terrain by `tools/contours.py`.
+  A Voronoi cell mesh with leaf veins was mocked up and not chosen.
+- Language switch (NL/EN) sits next to the name, not in the tab row.
+- Homepage coordinates are rounded (52°N 5°E); the city stays.
 - Project pages keep League Gothic headings like the rest of the site. Georgia
   serif headings were tried and rejected.
 - Body type: Inter Tight. Metadata: JetBrains Mono. All fonts are self-hosted in
