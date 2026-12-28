@@ -29,7 +29,7 @@ PERSON = {
     "jobTitle": "Environmental scientist",
     "description": "Environmental scientist working on ecological modelling, "
                    "climate–ecology interactions, spatial analysis and scientific computing.",
-    "address": {"@type": "PostalAddress", "addressCountry": "NL"},
+    "address": {"@type": "PostalAddress", "addressLocality": "Utrecht", "addressCountry": "NL"},
     "worksFor": {"@type": "Organization", "name": "Regelink Ecologie & Landschap"},
     "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "University of Groningen"},

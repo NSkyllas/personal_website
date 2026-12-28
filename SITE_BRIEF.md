@@ -955,7 +955,7 @@ Use a very small footer.
 
 Possible content:
 
-`Nomikos Skyllas · Netherlands`
+`Nomikos Skyllas · Utrecht, Netherlands`
 
 and/or
 
